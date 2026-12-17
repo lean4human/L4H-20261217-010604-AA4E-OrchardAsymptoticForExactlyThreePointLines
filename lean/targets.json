@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010604-AA4E-OrchardAsymptoticForExactlyThreePointLines",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d8d4468f8c07247b18de20090ee1953f0e3d12acf9985c63ad4bf237d0583535",
+      "source": {
+        "revision": "b86a981e2173dff81a3cbcb1ff2640d7702133cf",
+        "path": "README.md",
+        "sha256": "5a2c3e87a9e488f1686ed8365545fa89a8dc6703e66311dfd061ff1878235d6a",
+        "authors": [
+          "Stefan A. Burr",
+          "Branko Grünbaum",
+          "N. J. A. Sloane"
+        ],
+        "locator": "Problem 669, supplementary text after the Orchard Problem attribution, first displayed comparison, for lines through exactly three points. Theorem 1.3, p. 3, gives the eventual sharp upper bound for lines containing precisely three points. Proposition 2.6, pp. 18–19, supplies equality examples.",
+        "prior_credit": "Sylvester posed the classical Orchard Problem. Burr, Grünbaum and Sloane established the construction behind the asymptotic comparison. Green and Tao proved the eventual exact maximum, which implies the linear error bound. Sylvester 提出了经典果园问题。Burr、Grünbaum 和 Sloane 给出渐近比较所用的构造。Green 和 Tao 证明充分大时的精确极值，由此可得线性误差界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For a set of $n$ distinct points in the real plane, count the distinct lines through exactly three of its points. Let $f_3(n)$ be the maximum of this count over all such sets. As $n$ tends to infinity,\n\n$$f_3(n) = \\frac{n^2}{6} - O(n).$$\n\nIn particular, there is a constant $C>0$ such that $f_3(n) - n^2/6$ has absolute value at most $Cn$ for all sufficiently large $n$.",
+          "title": "The Orchard Problem asymptotic for lines through exactly three points",
+          "value": "The linear error bound identifies the leading coefficient of the largest possible count of lines that meet exactly three of the given points."
+        },
+        "zh": {
+          "statement": "给定实平面内由 $n$ 个互异点组成的集合，计数经过其中恰好三个点的不同直线。记 $f_3(n)$ 为在所有这类点集上取到的最大计数。当 $n$ 趋于无穷时，\n\n$$f_3(n) = \\frac{n^2}{6} - O(n).$$\n\n具体而言，存在常数 $C>0$，使得对所有充分大的 $n$，$f_3(n) - n^2/6$ 的绝对值至多为 $Cn$。",
+          "title": "果园问题中恰过三点的直线数的渐近极值",
+          "value": "线性误差界确定了恰过三个给定点的直线数的最大值的首项系数。"
+        }
+      }
+    }
+  }
 }
